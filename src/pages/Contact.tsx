@@ -42,7 +42,7 @@ export default function Contact() {
                 className="text-base leading-loose mb-8"
                 style={{ color: 'rgba(var(--charcoal-rgb),0.72)' }}
               >
-                We're a small team and we aim to respond to all queries within one business day. For order-related queries — shipping, tracking, returns — please contact Takealot directly through your order page.
+                We're a small team and we aim to respond to all queries within one business day. For order-related queries such as shipping, tracking, returns please contact Takealot directly through your order page.
               </p>
 
               <div className="space-y-8">
@@ -111,9 +111,9 @@ export default function Contact() {
                 </p>
                 <p
                   className="text-sm leading-relaxed mb-5"
-                  style={{ color: 'rgba(var(--parchment-rgb),0.65)' }}
+                  style={{ color: 'rgba(var(--parchment-rgb),0.65)' }}y7
                 >
-                  For questions about your order — tracking, delivery, or returns — please contact Takealot through your order page. They manage fulfilment for all Haven One purchases.
+                  For questions about your order such as tracking, delivery, or returns  please contact Takealot through your order page. They manage fulfilment for all Haven One purchases.
                 </p>
                 <a
                   href={SITE.takealotUrl}
