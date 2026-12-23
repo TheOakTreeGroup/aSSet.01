@@ -111,7 +111,7 @@ export default function Contact() {
                 </p>
                 <p
                   className="text-sm leading-relaxed mb-5"
-                  style={{ color: 'rgba(var(--parchment-rgb),0.65)' }}y7
+                  style={{ color: 'rgba(var(--parchment-rgb),0.65)' }}
                 >
                   For questions about your order such as tracking, delivery, or returns  please contact Takealot through your order page. They manage fulfilment for all Haven One purchases.
                 </p>
